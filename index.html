@@ -1,0 +1,156 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Evently - Event Management</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Evently<span>.</span></h2>
+
+    <p class="menu-title">MENU</p>
+    <a href="#" onclick="showPage('Dashboard',this)" class="active">Dashboard</a>
+    <a href="#" onclick="showPage('Events',this)">Events</a>
+    <a href="#" onclick="showPage('Calendar',this)">Calendar</a>
+    <a href="#" onclick="showPage('Attendees',this)">Attendees</a>
+    <a href="#" onclick="showPage('Bookings',this)">Bookings</a>
+
+    <p class="menu-title">MANAGEMENT</p>
+    <a href="#" onclick="showPage('Vendors',this)">Vendors</a>
+    <a href="#" onclick="showPage('Budget',this)">Budget</a>
+    <a href="#" onclick="showPage('Tasks',this)">Tasks</a>
+    <a href="#" onclick="showPage('Team',this)">Team</a>
+    <a href="#" onclick="showPage('Reports',this)">Reports</a>
+
+    <p class="menu-title">GENERAL</p>
+    <a href="#" onclick="showPage('Settings',this)">Settings</a>
+
+    <div class="profile">
+        <div class="avatar">VP</div>
+        <div>
+            <b>Vandana Priyanka</b>
+            <small>Administrator</small>
+        </div>
+    </div>
+</div>
+
+<div class="main">
+
+    <header>
+        <div>
+            <h2 id="pageTitle">Dashboard</h2>
+            <p>Welcome back! Here's what's happening with your events.</p>
+        </div>
+        <div class="header-right">
+            <span>🔔</span>
+            <span class="admin">Admin</span>
+        </div>
+    </header>
+
+    <div id="pageContent">
+
+        <div class="welcome">
+            <div>
+                <h2>Manage your events smarter.</h2>
+                <p>Plan, organize and track all your events in one place.</p>
+            </div>
+            <button onclick="showPage('Events')">+ Create Event</button>
+        </div>
+
+        <div class="stats">
+            <div class="card">
+                <p>Total Events</p>
+                <h2>24</h2>
+                <small>↑ 12% this month</small>
+            </div>
+            <div class="card">
+                <p>Total Attendees</p>
+                <h2>1,280</h2>
+                <small>↑ 18% this month</small>
+            </div>
+            <div class="card">
+                <p>Total Bookings</p>
+                <h2>856</h2>
+                <small>↑ 8% this month</small>
+            </div>
+            <div class="card">
+                <p>Total Revenue</p>
+                <h2>₹4,85,000</h2>
+                <small>↑ 15% this month</small>
+            </div>
+        </div>
+
+        <div class="section-heading">
+            <h3>Upcoming Events</h3>
+            <button class="light-btn" onclick="showPage('Events')">View All</button>
+        </div>
+
+        <div class="event-list">
+            <div class="event">
+                <div class="event-icon">🎵</div>
+                <div class="event-info">
+                    <b>Music Fest 2026</b>
+                    <p>Hyderabad · 15 December 2026</p>
+                </div>
+                <span class="status green">Upcoming</span>
+            </div>
+
+            <div class="event">
+                <div class="event-icon">💼</div>
+                <div class="event-info">
+                    <b>Business Conference</b>
+                    <p>Hyderabad · 20 December 2026</p>
+                </div>
+                <span class="status blue">Planning</span>
+            </div>
+
+            <div class="event">
+                <div class="event-icon">🎨</div>
+                <div class="event-info">
+                    <b>Creative Art Exhibition</b>
+                    <p>Hyderabad · 28 December 2026</p>
+                </div>
+                <span class="status green">Upcoming</span>
+            </div>
+
+            <div class="event">
+                <div class="event-icon">🎓</div>
+                <div class="event-info">
+                    <b>Tech Summit</b>
+                    <p>Hyderabad · 05 January 2027</p>
+                </div>
+                <span class="status orange">Planning</span>
+            </div>
+        </div>
+
+        <div class="bottom-grid">
+            <div class="panel">
+                <h3>Recent Activity</h3>
+                <p>● New booking received – Music Fest</p>
+                <p>● Vendor added – Creative Events</p>
+                <p>● Payment received – ₹12,000</p>
+                <p>● New attendee registered</p>
+            </div>
+
+            <div class="panel">
+                <h3>Event Overview</h3>
+                <p>Completed Events <b>12</b></p>
+                <div class="progress"><div style="width:65%"></div></div>
+                <p>Upcoming Events <b>8</b></p>
+                <div class="progress"><div style="width:45%"></div></div>
+                <p>Planning Events <b>4</b></p>
+                <div class="progress"><div style="width:25%"></div></div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
